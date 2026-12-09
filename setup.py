@@ -70,7 +70,7 @@ cmdclass["build_ext"] = CMakeBuild
 
 setuptools.setup(
     name="nlzss11",
-    version="1.8",
+    version="1.9",
     cmdclass=cmdclass,
     author="lepelog",
     description="Library for data (de)compression using Nintendo's lzss11 algorithm",
