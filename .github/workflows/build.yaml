@@ -24,7 +24,7 @@ jobs:
     - name: Upload wheels
       uses: actions/upload-artifact@master
       with:
-        name: dist-win-${{ matrix.python-version }}
+        name: wheels-win-${{ matrix.python-version }}
         path: dist
 
   linux:
@@ -45,7 +45,7 @@ jobs:
     - name: Upload wheels
       uses: actions/upload-artifact@master
       with:
-        name: wheelhouse
+        name: wheels-linux
         path: wheelhouse
 
   sdist:
@@ -62,7 +62,7 @@ jobs:
     - name: Upload wheels
       uses: actions/upload-artifact@master
       with:
-        name: dist-source
+        name: wheels-sdist
         path: dist
 
   macos:
@@ -89,7 +89,7 @@ jobs:
     - name: Upload wheels
       uses: actions/upload-artifact@master
       with:
-        name: dist-mac-${{ matrix.python-version }}
+        name: wheels-mac-${{ matrix.python-version }}
         path: dist
 
   release:
